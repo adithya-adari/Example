@@ -1,0 +1,39 @@
+.bg{
+    background-color: antiquewhite;  
+    text-align: center;
+    height: 100vh;
+    
+}
+.hd{
+    color:red;
+    
+}
+.tabel{
+    display: flex;
+    justify-content: center;
+    
+}
+table{
+    border-collapse:collapse;
+    width: 60%;
+
+}
+th{
+    background-color: orangered;
+}
+th,td{
+    border: 2px solid black;
+    padding: 20px;
+    font-size:25px
+}
+.bt{
+    margin: 20px;
+    padding: 10px;
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+    width: 10%;
+}
+hr{
+    width: 60%;
+}

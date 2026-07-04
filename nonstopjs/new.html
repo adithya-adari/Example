@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>
+
+    </title>
+    </head>
+    <body>
+        <button onclick="handleClick()">CLICK ME</button>
+        <button onclick="handleClick1()">Enter</button>
+        <button onclick="handleClick2()">delete</button>
+        <script>
+            function handleClick() {
+                alert('Button clicked');
+            }
+            function handleClick1(){
+                let name = prompt('What is your name?')
+                alert('hello, '+ name +'!')
+            }
+            function handleClick2(){
+                let x= confirm('Are sure do you waant to delete it')
+                if (x){
+                    alert("item deleted")
+
+                }
+                else{
+                    alert("item not deleted")
+                }
+            }
+        </script>
+    </body>
+</html>
